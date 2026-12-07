@@ -29,6 +29,9 @@ function build(){
   idx = [];
   Object.entries(PG).forEach(([k, f]) => idx.push({type:'pg', title:t('pg.' + k + '.k'), sub:t('pg.' + k + '.t'), href:f + '.html', extra:t('pg.' + k + '.l')}));
   idx.push({type:'pg', title:t('nav.home'), sub:t('hb.h'), href:'index.html'});
+  Object.entries(window.VENDORS || {}).forEach(([k, v]) => { const L = o => o[T.lang()] || o.en;
+    idx.push({type:'vd', title:v.name, sub:L(v.tag), href:`vendor-${k}.html`, extra:L(v.lead) + ' ' + L(v.origin)});
+    v.products.forEach(p => idx.push({type:'vd', title:`${v.name} · ${L(p.t)}`, sub:p.i.join(' · '), href:`vendor-${k}.html#vproducts`})); });
   (window.PROJ || []).forEach(p => idx.push({type:'pr', title:p.n, sub:t(p.cl) + ' · ' + t(p.d), href:'projects.html?q=' + encodeURIComponent(p.n)}));
   for (let i = 1; i <= 12; i++) idx.push({type:'sv', title:t('sv' + i + '.t'), sub:t('sv' + i + '.d'), href:'services.html'});
   for (let i = 1; i <= 8; i++) idx.push({type:'it', title:t('sr.' + i + '.t'), sub:t('sr.' + i + '.d'), href:'inventory.html'});

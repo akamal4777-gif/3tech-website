@@ -109,7 +109,7 @@ if (pp){
 
 /* ================= PRODUCT SHOWROOM ================= */
 const sr = $('#srW');
-if (sr){
+{
   const loopD = 'M88 58 C 128 58 92 140 150 140 C 208 140 172 58 212 58';
   const ART = {
     fiber: () => `${R.zip(loopD, R.J.aqua, 2.6)}<g transform="translate(18 58)">${R.lcSide('url(#rgAqua)', R.J.aqua)}</g><g transform="translate(282 58) scale(-1 1)">${R.lcSide('url(#rgAqua)', R.J.aqua)}</g>`,
@@ -128,6 +128,8 @@ if (sr){
       for (let i = 0; i < 8; i++){ const yy = 30 + i * 14; g += `<path d="M186 ${70 + i * 3} C 220 ${70 + i * 3} 236 ${yy} 262 ${yy}" fill="none" stroke="#F0C02E" stroke-width="1.8"/><rect x="262" y="${yy - 5}" width="16" height="10" rx="1.5" fill="url(#rgGreenC)"/><rect x="278" y="${yy - 1.5}" width="5" height="3" fill="url(#rgCeram)"/>`; } return g; },
     rack: () => `<polygon points="168,10 196,22 196,154 168,146" fill="#11151C"/><rect x="96" y="10" width="72" height="136" rx="3" fill="#1B2028" stroke="#05070A"/><rect x="102" y="18" width="60" height="120" rx="2" fill="url(#rgMesh)"/><rect x="156" y="66" width="4" height="22" rx="2" fill="#9AA4B5"/><rect x="100" y="146" width="8" height="6" fill="#0B0D11"/><rect x="156" y="146" width="8" height="6" fill="#0B0D11"/><rect x="104" y="12" width="56" height="3" fill="#2E3440"/>`
   };
+  window.PRODART = ART;
+  if (sr){
   const P = [['fiber','lab.html'],['mpo','inventory.html'],['copper','inventory.html'],['keystone','inventory.html'],['panel','inventory.html'],['odf','inventory.html'],['splitter','inventory.html'],['rack','inventory.html']];
   let sw = null;
   onLang(() => {
@@ -141,5 +143,6 @@ if (sr){
     if (window.Swiper) sw = new Swiper('#srSw', {slidesPerView:'auto', spaceBetween:16, grabCursor:true, freeMode:{enabled:true, sticky:false}, speed:600,
       autoplay: RM ? false : {delay:2600, disableOnInteraction:true, pauseOnMouseEnter:true}, navigation:{prevEl:'#srPrev', nextEl:'#srNext'}, keyboard:{enabled:true, onlyInViewport:true}});
   });
+}
 }
 })();

@@ -46,3 +46,7 @@ for (var k2 in AR) I.ar[k2] = AR[k2];
 var EN={'sx.btn':'Search','sx.ph':'Search pages, projects, products and services','sx.none':'No results. Try another word, or ask us on WhatsApp.','sx.pg':'Page','sx.pr':'Project','sx.it':'Product','sx.sv':'Service','sx.hint':'Enter to open · Esc to close'};
 var AR={'sx.btn':'بحث','sx.ph':'ابحث في الصفحات والمشروعات والمنتجات والخدمات','sx.none':'لا توجد نتائج. جرّب كلمة أخرى أو اسألنا على واتساب.','sx.pg':'صفحة','sx.pr':'مشروع','sx.it':'منتج','sx.sv':'خدمة','sx.hint':'Enter للفتح · Esc للإغلاق'};
 for(var k in EN)I.en[k]=EN[k];for(var k2 in AR)I.ar[k2]=AR[k2];})();
+(function(){var I=window.I18N;
+var EN={'nav.brands':'Brands','vn.qubix':'QUBIX · Italy','vn.nexconec':'NEXCONEC · Hong Kong','vn.hfcl':'HFCL · India','vn.rm':'R&M · Switzerland','sx.vd':'Brand'};
+var AR={'nav.brands':'العلامات','vn.qubix':'QUBIX · إيطاليا','vn.nexconec':'NEXCONEC · هونج كونج','vn.hfcl':'HFCL · الهند','vn.rm':'R&M · سويسرا','sx.vd':'علامة'};
+for(var k in EN)I.en[k]=EN[k];for(var k2 in AR)I.ar[k2]=AR[k2];})();
