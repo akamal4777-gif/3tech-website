@@ -2,4 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/techeg/public_html/
-    - /bin/cp -R *.html *.xml *.txt .htaccess css js lib img video fonts $DEPLOYPATH
+    - /bin/cp -R *.html *.xml *.txt favicon.ico site.webmanifest .htaccess css js lib img video fonts $DEPLOYPATH

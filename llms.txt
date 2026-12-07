@@ -1,0 +1,30 @@
+# 3TECH (3Technology)
+
+> Egyptian passive network infrastructure company based in New Cairo. 3TECH designs, supplies, installs, tests and certifies fiber optic, structured cabling, data center and FTTH networks across Egypt, and holds stock of global brands in Cairo.
+
+- Sole agent in Egypt for HFCL / Futureline (India), Qubix-CCS (Italy) and Nexconec (Hong Kong); R&M (Switzerland) Platinum partner.
+- Own fiber assembly unit in Cairo: custom patch cords, pigtails and MPO trunks with test reports.
+- Reference project: Justice City, New Administrative Capital (11 buildings, 31,000 points, 32 km OM4 fiber, with R&M for Orange Egypt).
+- Free technical consultation: technical-support@3tech-eg.com
+- Sales: sales@3tech-eg.com, mobile and WhatsApp +20 120 227 9701, office +20 2 2572 6657
+- Address: Plot 269, Al Alf Masnaa City, New Cairo, Egypt
+- Languages: English and Arabic (Arabic pages start with ar-)
+
+## Pages
+- [Home](https://3tech-eg.com/): overview, brands, services
+- [Operations](https://3tech-eg.com/operations.html): data centers, fiber, FTTH, wireless, low current, software licences
+- [Projects](https://3tech-eg.com/projects.html): project references across Egypt
+- [Justice City case study](https://3tech-eg.com/justice-city.html)
+- [Inventory](https://3tech-eg.com/inventory.html): products in stock and online quote basket
+- [Assembly lab](https://3tech-eg.com/lab.html): custom fiber cords
+- [Services](https://3tech-eg.com/services.html): supply, testing, maintenance, migration
+- [Certifications](https://3tech-eg.com/certifications.html)
+- [Tools](https://3tech-eg.com/tools.html): fiber loss and cable quantity calculators
+- [News and FAQ](https://3tech-eg.com/news.html)
+- [Contact](https://3tech-eg.com/contact.html)
+
+## Brands
+- [QUBIX](https://3tech-eg.com/vendor-qubix.html): structured cabling, racks, test instruments, switches (Italy)
+- [NEXCONEC](https://3tech-eg.com/vendor-nexconec.html): MTP/MPO and high-density fiber (Hong Kong)
+- [HFCL](https://3tech-eg.com/vendor-hfcl.html): optical fiber and cables, interconnect, Wi-Fi, 5G (India)
+- [R&M](https://3tech-eg.com/vendor-rm.html): LAN, data center and public network cabling, inteliPhy (Switzerland)

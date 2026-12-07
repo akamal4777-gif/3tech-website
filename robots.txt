@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /cgi-bin/
+Disallow: /indexnow.json
 
 Sitemap: https://3tech-eg.com/sitemap.xml
