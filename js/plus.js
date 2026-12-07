@@ -3,7 +3,7 @@
 'use strict';
 const T = window.T3; if (!T) return;
 const $ = (s, r = document) => r ? r.querySelector(s) : null, $$ = (s, r = document) => r ? [...r.querySelectorAll(s)] : [];
-const PAGE = {overview:'index.html', ops:'operations.html', live:'justice-city.html', track:'3track.html', projects:'projects.html', refs:'projects.html', gallery:'gallery.html', global:'inventory.html', inventory:'inventory.html', lab:'lab.html', services:'services.html', trust:'certifications.html', tools:'tools.html', news:'news.html', contact:'contact.html'};
+const PAGE = {overview:'index.html', ops:'operations.html', live:'justice-city.html', track:'3track.html', projects:'projects.html', refs:'projects.html', global:'inventory.html', inventory:'inventory.html', lab:'lab.html', services:'services.html', trust:'certifications.html', tools:'tools.html', news:'news.html', contact:'contact.html'};
 const {t, esc, onLang} = T;
 const RM = T.RM;
 const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
