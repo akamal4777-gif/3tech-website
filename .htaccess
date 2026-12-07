@@ -4,10 +4,13 @@ Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
-# Redirect to HTTPS: uncomment once the SSL certificate for 3tech-eg.com is valid
-# RewriteEngine On
-# RewriteCond %{HTTPS} off
-# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Always use https://3tech-eg.com (no www), one canonical address for visitors and search engines
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.3tech-eg\.com$ [NC]
+RewriteRule ^ https://3tech-eg.com%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^3tech-eg\.com$ [NC]
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://3tech-eg.com%{REQUEST_URI} [L,R=301]
 
 <IfModule mod_mime.c>
   AddType image/webp .webp
