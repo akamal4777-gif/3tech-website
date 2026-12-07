@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html data-alt-ar="ar-guide-ftth-gpon.html" data-alt-en="guide-ftth-gpon.html" dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>أساسيات FTTH وGPON: المقسمات والأطوال الموجية وXGS-PON | 3TECH</title>
+<meta content="#050B16" name="theme-color"/>
+<link href="img/mark.svg" rel="icon"/>
+<script>try{var q=new URLSearchParams(location.search).get('lang');if(q==='ar'||q==='en')localStorage.setItem('3t-lang',q);}catch(e){}try{var L=localStorage.getItem('3t-lang');if(L==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl'}if(sessionStorage.getItem('3t-boot'))document.documentElement.classList.add('seen')}catch(e){}</script>
+<link as="font" crossorigin="" href="fonts/cairo-latin-wght-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="css/site.min.css?v=26620b8a" rel="stylesheet"/>
+<link href="site.webmanifest" rel="manifest"/>
+<link href="favicon.ico" rel="icon" sizes="32x32"/>
+<meta content="شرح FTTH وGPON للمطورين والمهندسين: كيف تعمل PON، وسرعات GPON وXGS-PON، ونسب التقسيم، والمكونات، وقائمة التصميم." name="description"/>
+<link href="https://3tech-eg.com/ar-guide-ftth-gpon.html" rel="canonical"/>
+<link href="https://3tech-eg.com/guide-ftth-gpon.html" hreflang="en" rel="alternate"/>
+<link href="https://3tech-eg.com/ar-guide-ftth-gpon.html" hreflang="ar" rel="alternate"/>
+<link href="https://3tech-eg.com/guide-ftth-gpon.html" hreflang="x-default" rel="alternate"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots"/>
+<meta content="#050b16" name="theme-color"/>
+<meta content="EG-C" name="geo.region"/><meta content="New Cairo" name="geo.placename"/><meta content="29.9733;31.4887" name="geo.position"/><meta content="29.9733, 31.4887" name="ICBM"/>
+<meta content="website" property="og:type"/>
+<meta content="3TECH · 3TECHNOLOGY" property="og:site_name"/>
+<meta content="ar_EG" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="https://3tech-eg.com/ar-guide-ftth-gpon.html" property="og:url"/>
+<meta content="أساسيات FTTH وGPON: المقسمات والأطوال الموجية وXGS-PON | 3TECH" property="og:title"/>
+<meta content="شرح FTTH وGPON للمطورين والمهندسين: كيف تعمل PON، وسرعات GPON وXGS-PON، ونسب التقسيم، والمكونات، وقائمة التصميم." property="og:description"/>
+<meta content="https://3tech-eg.com/img/house-modern.jpg" property="og:image"/>
+<meta content="أساسيات FTTH وGPON: المقسمات والأطوال الموجية وXGS-PON | 3TECH" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="أساسيات FTTH وGPON: المقسمات والأطوال الموجية وXGS-PON | 3TECH" name="twitter:title"/>
+<meta content="شرح FTTH وGPON للمطورين والمهندسين: كيف تعمل PON، وسرعات GPON وXGS-PON، ونسب التقسيم، والمكونات، وقائمة التصميم." name="twitter:description"/>
+<meta content="https://3tech-eg.com/img/house-modern.jpg" name="twitter:image"/>
+<link href="img/icon-192.png" rel="apple-touch-icon"/><link as="image" fetchpriority="high" href="img/house-modern.webp" rel="preload"/><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://3tech-eg.com/#business", "name": "3TECH (3Technology)", "alternateName": ["3TECH", "3Technology", "ثري تك", "ثري تكنولوجي"], "url": "https://3tech-eg.com/", "logo": "https://3tech-eg.com/img/logo-mark.png", "image": "https://3tech-eg.com/img/nac-capital.jpg", "description": "Fiber optics, structured cabling, data centers and FTTH across Egypt. Sole agent of HFCL, Qubix and Nexconec, R&M Platinum partner. Stock in Cairo.", "telephone": "+20 120 227 9701", "email": "sales@3tech-eg.com", "address": {"@type": "PostalAddress", "streetAddress": "Plot 269, Al Alf Masnaa City", "addressLocality": "New Cairo", "addressRegion": "Cairo Governorate", "addressCountry": "EG"}, "geo": {"@type": "GeoCoordinates", "latitude": 29.9733, "longitude": 31.4887}, "areaServed": {"@type": "Country", "name": "Egypt"}, "priceRange": "$$", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "11:00", "closes": "20:00"}], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "sales@3tech-eg.com", "telephone": "+20 120 227 9701", "areaServed": "EG", "availableLanguage": ["English", "Arabic"]}, {"@type": "ContactPoint", "contactType": "technical support", "email": "technical-support@3tech-eg.com", "telephone": "+20 120 227 9701", "areaServed": "EG", "availableLanguage": ["English", "Arabic"]}, {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+20 2 2572 6657", "email": "info@3tech-eg.com", "areaServed": "EG"}], "brand": [{"@type": "Brand", "name": "HFCL"}, {"@type": "Brand", "name": "Futureline"}, {"@type": "Brand", "name": "QUBIX"}, {"@type": "Brand", "name": "NEXCONEC"}, {"@type": "Brand", "name": "R&M"}], "knowsAbout": ["Fiber optic networks", "Structured cabling", "Data center cabling", "FTTH", "MPO/MTP", "Fiber patch cords", "Low current systems", "Network testing and certification"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Free technical consultation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Structured cabling installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fiber optic installation and splicing"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Data center cabling"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "FTTH networks"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom fiber patch cords"}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://3tech-eg.com/ar.html"}, {"@type": "ListItem", "position": 2, "name": "مركز المعرفة", "item": "https://3tech-eg.com/ar-guides.html"}, {"@type": "ListItem", "position": 3, "name": "أساسيات FTTH وGPON", "item": "https://3tech-eg.com/ar-guide-ftth-gpon.html"}]}, {"@context": "https://schema.org", "@type": "WebPage", "name": "أساسيات FTTH وGPON: المقسمات والأطوال الموجية وXGS-PON | 3TECH", "description": "شرح FTTH وGPON للمطورين والمهندسين: كيف تعمل PON، وسرعات GPON وXGS-PON، ونسب التقسيم، والمكونات، وقائمة التصميم.", "url": "https://3tech-eg.com/ar-guide-ftth-gpon.html", "inLanguage": "ar", "isPartOf": {"@type": "WebSite", "name": "3TECH", "url": "https://3tech-eg.com/"}, "publisher": {"@id": "https://3tech-eg.com/#business"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "ما الفرق بين GPON وXGS-PON؟", "acceptedAnswer": {"@type": "Answer", "text": "تقدم GPON سرعة 2.5 جيجابت/ث تنزيل و1.25 جيجابت/ث رفع، وتقدم XGS-PON سرعة 10 جيجابت/ث في الاتجاهين على أطوال موجية مختلفة، لذا يمكن تشغيلهما على نفس الألياف."}}]}, {"@context": "https://schema.org", "@type": "TechArticle", "headline": "أساسيات FTTH وGPON للمطورين والمهندسين", "description": "كيف توصل الشبكة الضوئية السلبية الألياف إلى كل وحدة، وما المكونات المطلوبة، والأرقام التي تحكم التصميم.", "inLanguage": "ar", "url": "https://3tech-eg.com/ar-guide-ftth-gpon.html", "image": "https://3tech-eg.com/img/house-modern.jpg", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "3TECH engineering team", "url": "https://3tech-eg.com/"}, "publisher": {"@id": "https://3tech-eg.com/#business"}, "mainEntityOfPage": "https://3tech-eg.com/ar-guide-ftth-gpon.html"}]</script></head>
+<body>
+<a class="skip" data-t="ft.back" href="#main">العودة للأعلى</a>
+<div aria-hidden="true" class="boot" id="boot"><div class="boot-in"><img alt="" decoding="async" src="img/mark.svg"/><p data-t="boot.1">جارٍ الاتصال بمركز عمليات 3TECH</p><div class="bar"><i></i></div><div class="boot-pp"><i style="--d:0.00s"></i><i style="--d:0.07s"></i><i style="--d:0.14s"></i><i style="--d:0.21s"></i><i style="--d:0.28s"></i><i style="--d:0.35s"></i><i style="--d:0.42s"></i><i style="--d:0.49s"></i><i style="--d:0.56s"></i><i style="--d:0.63s"></i><i style="--d:0.70s"></i><i style="--d:0.77s"></i></div></div></div>
+<header class="top" id="top">
+<div class="wrap">
+<a aria-label="3TECHNOLOGY" class="brand" href="ar.html"><img alt="" decoding="async" src="img/mark.svg"/><b><span>3</span>TECHNOLOGY</b></a>
+<div aria-label="Status" class="status"><i></i><span class="txt" data-t="top.status">الشبكة تعمل</span><span class="clk" id="clk">--:--</span></div>
+<nav aria-label="Main" class="nav" id="nav">
+<a data-t="nav.home" href="ar.html">الرئيسية</a>
+<a data-t="nav.ops" href="ar-operations.html">العمليات</a>
+<a data-t="nav.pro" href="ar-projects.html">المشروعات</a>
+<a data-t="nav.inv" href="ar-inventory.html">المخزون</a>
+<a data-t="nav.lab" href="ar-lab.html">معمل التجميع</a>
+<a data-t="nav.svc2" href="ar-services.html">الخدمات</a>
+<a data-t="nav.con" href="ar-contact.html">تواصل معنا</a>
+<div class="more"><button aria-expanded="false" aria-haspopup="true" class="more-b" type="button"><span data-t="nav.more">المزيد</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 9l6 6 6-6"></path></svg></button>
+<div class="more-m"><a data-t="nav.sol" href="ar-solutions.html">الحلول</a><a data-t="nav.gd" href="ar-guides.html">مركز المعرفة</a><a data-t="nav.jc" href="ar-justice-city.html">مدينة العدالة</a><a data-t="nav.trk" href="ar-3track.html">3Track</a><a data-t="nav.cert" href="ar-certifications.html">الشهادات</a><a data-t="nav.tools" href="ar-tools.html">أدوات المهندس</a><a data-t="nav.news" href="ar-news.html">الأخبار والأسئلة</a><span class="more-h" data-t="nav.brands">العلامات</span><a data-t="vn.qubix" href="ar-vendor-qubix.html">QUBIX · إيطاليا</a><a data-t="vn.nexconec" href="ar-vendor-nexconec.html">NEXCONEC · هونج كونج</a><a data-t="vn.hfcl" href="ar-vendor-hfcl.html">HFCL · الهند</a><a data-t="vn.rm" href="ar-vendor-rm.html">R&amp;M · سويسرا</a></div></div>
+<a class="btn btn-p m-q" data-t="cta.quote" href="ar-contact.html">اطلب عرض سعر</a>
+</nav>
+<div class="top-act">
+<button aria-label="بحث" class="sx-open" data-ta="sx.btn" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><kbd class="ltr">Ctrl K</kbd></button><button class="lang" data-t="lang" id="lang" type="button">English</button>
+<a class="btn btn-p btn-sm" data-t="cta.quote" href="#contact">اطلب عرض سعر</a>
+<button aria-controls="nav" aria-expanded="false" aria-label="القائمة" class="burger" data-ta="nav.menu" id="burger" type="button"><span></span></button>
+</div>
+</div>
+<i class="prog" id="prog"></i>
+</header>
+<main data-page="content" id="main">
+<section class="pg-hero">
+<div aria-hidden="true" class="pg-bg"><i style="background-image:url(img/house-modern.webp)"></i></div>
+<div class="wrap">
+<nav aria-label="Breadcrumb" class="crumb"><a data-t="nav.home" href="ar.html">الرئيسية</a><span aria-hidden="true">/</span><a href="ar-guides.html"><span>مركز المعرفة</span></a><span aria-hidden="true">/</span><span><span>أساسيات FTTH وGPON</span></span></nav>
+<h1 class="pg-h"><span>أساسيات FTTH وGPON للمطورين والمهندسين</span></h1>
+<p class="pg-l"><span>كيف توصل الشبكة الضوئية السلبية الألياف إلى كل وحدة، وما المكونات المطلوبة، والأرقام التي تحكم التصميم.</span></p>
+</div>
+</section>
+<section class="sec"><div class="wrap art-g">
+<article class="art"><div><h2>كيف تعمل GPON</h2>
+<p>يرسل جهاز OLT لدى المشغل شعيرة واحدة عبر مقسمات سلبية إلى ما يصل إلى 64 أو 128 منزلاً، ولكل منزل جهاز ONT. لا يحتاج أي عنصر بين OLT وONT إلى كهرباء، مما يجعل الشبكة بسيطة وموثوقة.</p>
+<table><thead><tr><th></th><th>GPON (ITU-T G.984)</th><th>XGS-PON (ITU-T G.9807.1)</th></tr></thead><tbody>
+<tr><td>السرعة</td><td>2.5 جيجابت/ث تنزيل / 1.25 جيجابت/ث رفع</td><td>10 جيجابت/ث متماثلة</td></tr>
+<tr><td>الأطوال الموجية</td><td>1490 نانومتر تنزيل / 1310 نانومتر رفع</td><td>1577 نانومتر تنزيل / 1270 نانومتر رفع</td></tr>
+<tr><td>التقسيم المعتاد</td><td>1:32 أو 1:64</td><td>من 1:32 إلى 1:128</td></tr>
+<tr><td>المدى المعتاد</td><td>حتى 20 كم</td><td>حتى 20 كم</td></tr></tbody></table>
+<p>يمكن للتقنيتين مشاركة نفس الألياف، لذا يمكن ترقية الشبكة الجيدة دون كابلات جديدة.</p>
+<h2>المكونات</h2>
+<ul><li>كابل التغذية وODF في غرفة الاتصالات الرئيسية.</li>
+<li>مقسمات PLC وصناديق توزيع الألياف في كل دور أو مبنى.</li>
+<li>كابلات Drop لكل وحدة ومخرج حائط، عادة SC/APC (أخضر).</li>
+<li>ألياف OS2 أحادية النمط في كامل الشبكة.</li></ul>
+<h2>قائمة التصميم</h2>
+<ul><li>الاتفاق على نسبة التقسيم وميزانية الفقد مع المشغلين المستهدفين.</li>
+<li>ترك شعيرات ومنافذ مقسمات احتياطية للتوسع.</li>
+<li>اختبار وتسجيل الفقد ومنحنى OTDR لكل وحدة عند التسليم.</li></ul>
+<p>راجع <a href="ar-ftth-network-egypt.html">خدمة تركيب FTTH</a>.</p><p class="art-cta">تحتاج مساعدة في التصميم أو جدول الكميات؟ اطلب <a href="mailto:technical-support@3tech-eg.com?subject=Free%20consultation%20request">استشارة مجانية</a> من مهندسينا أو <a href="ar-contact.html">اطلب عرض سعر</a>.</p></div>
+<h2><span>أسئلة شائعة</span></h2><details class="art-q"><summary><span>ما الفرق بين GPON وXGS-PON؟</span></summary><p><span>تقدم GPON سرعة 2.5 جيجابت/ث تنزيل و1.25 جيجابت/ث رفع، وتقدم XGS-PON سرعة 10 جيجابت/ث في الاتجاهين على أطوال موجية مختلفة، لذا يمكن تشغيلهما على نفس الألياف.</span></p></details></article>
+<aside class="art-side"><h2><span>ذو صلة</span></h2><a class="art-card" href="ar-ftth-network-egypt.html"><b><span>شبكات FTTH وGPON للكمبوندات والمباني</span></b><span><span>ألياف حتى المنزل للكمبوندات السكنية والأبراج والمباني التجارية: التصميم والمقسمات وصناديق التوزيع وكابلات Drop والاختبار.</span></span></a><a class="art-card" href="ar-guide-fiber-loss-budget.html"><b><span>كيف تحسب ميزانية فقد الألياف الضوئية</span></b><span><span>ميزانية الفقد هي أقصى فقد ضوئي مسموح به في الوصلة. تُحسب قبل التركيب وتُقارن بها نتائج الاختبار عند التسليم.</span></span></a><a class="art-card" href="ar-vendor-hfcl.html"><b><span>منتجات HFCL</span></b></a><a class="art-card" href="ar-vendor-rm.html"><b><span>منتجات R&amp;M</span></b></a>
+<div class="art-fc"><b><span>استشارة مجانية</span></b><p><span>يراجع مهندسونا تصميمك أو جدول الكميات دون أي رسوم.</span></p>
+<a class="btn btn-p btn-sm" href="mailto:technical-support@3tech-eg.com?subject=Free%20consultation%20request">technical-support@3tech-eg.com</a></div></aside>
+</div></section><section class="cta-band"><div class="wrap"><div class="cta-in"><div><h2 data-t="cta.h">تخطط لشبكة أو مركز بيانات أو مشروع FTTH؟</h2><p data-t="cta.p">أخبرنا بما تبنيه، وسيرد عليك مهندس بنطاق العمل وعرض سعر.</p><p class="cta-fc"><b data-t="fc.b">استشارة مجانية</b> <span data-t="fc.t">لست متأكداً مما تحتاجه؟ مهندسونا يقدمون الاستشارة دون أي رسوم:</span> <a class="ltr" href="mailto:technical-support@3tech-eg.com?subject=Free%20consultation%20request">technical-support@3tech-eg.com</a></p></div><div class="cta-a"><a class="btn btn-p" data-t="cta.quote" href="ar-contact.html">اطلب عرض سعر</a><a class="btn btn-g" href="https://wa.me/201202279701" rel="noopener" target="_blank">WhatsApp</a></div></div></div></section>
+</main>
+<footer class="foot">
+<div aria-hidden="true" class="foot-pp"><div class="wrap"><div class="fpp-in"><span class="ltr">3TECH · PATCH 01</span><div class="fpp-ports"><i style="--d:0.0s"></i><i style="--d:1.4s"></i><i style="--d:0.5s"></i><i style="--d:1.9s"></i><i style="--d:1.0s"></i><i style="--d:0.1s"></i><i style="--d:1.5s"></i><i style="--d:0.6s"></i><i style="--d:2.0s"></i><i style="--d:1.1s"></i><i style="--d:0.2s"></i><i style="--d:1.6s"></i><i style="--d:0.7s"></i><i style="--d:2.1s"></i><i style="--d:1.2s"></i><i style="--d:0.3s"></i><i style="--d:1.7s"></i><i style="--d:0.8s"></i><i style="--d:2.2s"></i><i style="--d:1.3s"></i><i style="--d:0.4s"></i><i style="--d:1.8s"></i><i style="--d:0.9s"></i><i style="--d:0.0s"></i><i style="--d:1.4s"></i><i style="--d:0.5s"></i><i style="--d:1.9s"></i><i style="--d:1.0s"></i><i style="--d:0.1s"></i><i style="--d:1.5s"></i><i style="--d:0.6s"></i><i style="--d:2.0s"></i><i style="--d:1.1s"></i><i style="--d:0.2s"></i><i style="--d:1.6s"></i><i style="--d:0.7s"></i><i style="--d:2.1s"></i><i style="--d:1.2s"></i><i style="--d:0.3s"></i><i style="--d:1.7s"></i><i style="--d:0.8s"></i><i style="--d:2.2s"></i><i style="--d:1.3s"></i><i style="--d:0.4s"></i><i style="--d:1.8s"></i><i style="--d:0.9s"></i><i style="--d:0.0s"></i><i style="--d:1.4s"></i></div></div></div></div>
+<div class="wrap">
+<div class="foot-g foot-g5">
+<div><a class="brand" href="ar.html"><img alt="" decoding="async" src="img/mark.svg"/><b><span>3</span>TECHNOLOGY</b></a><p data-t="ft.t" style="margin-top:12px">مزوّد حلول ذكية متكاملة</p><p data-t="gm.a">قطعة 269، مدينة الألف مصنع، القاهرة الجديدة، مصر</p></div>
+<div><h4 data-t="ft.l">تصفّح</h4><ul><li><a data-t="nav.ops" href="ar-operations.html">العمليات</a></li><li><a data-t="nav.pro" href="ar-projects.html">المشروعات</a></li><li><a data-t="nav.jc" href="ar-justice-city.html">مدينة العدالة</a></li><li><a data-t="nav.trk" href="ar-3track.html">3Track</a></li></ul></div><div><h4 data-t="nav.svc">الخدمات</h4><ul><li><a data-t="nav.svc2" href="ar-services.html">الخدمات</a></li><li><a data-t="nav.inv" href="ar-inventory.html">المخزون</a></li><li><a data-t="nav.lab" href="ar-lab.html">معمل التجميع</a></li><li><a data-t="nav.tools" href="ar-tools.html">أدوات المهندس</a></li></ul></div><div><h4 data-t="nav.brands">العلامات</h4><ul><li><a data-t="vn.qubix" href="ar-vendor-qubix.html">QUBIX · إيطاليا</a></li><li><a data-t="vn.nexconec" href="ar-vendor-nexconec.html">NEXCONEC · هونج كونج</a></li><li><a data-t="vn.hfcl" href="ar-vendor-hfcl.html">HFCL · الهند</a></li><li><a data-t="vn.rm" href="ar-vendor-rm.html">R&amp;M · سويسرا</a></li></ul></div><div><h4 data-t="nav.more">المزيد</h4><ul><li><a data-t="nav.sol" href="ar-solutions.html">الحلول</a></li><li><a data-t="nav.gd" href="ar-guides.html">مركز المعرفة</a></li><li><a data-t="nav.cert" href="ar-certifications.html">الشهادات</a></li><li><a data-t="nav.news" href="ar-news.html">الأخبار والأسئلة</a></li><li><a data-t="nav.con" href="ar-contact.html">تواصل معنا</a></li></ul></div>
+</div>
+<div class="foot-b"><span>© <span class="ltr">2026</span> 3Technology (3TECH). <span data-t="ft.r">جميع الحقوق محفوظة.</span></span><span data-t="ft.s">نُمكّن الحلول الذكية</span></div>
+</div>
+</footer><div aria-label="Search" aria-modal="true" class="sx" hidden="" id="sx" role="dialog"><div class="sx-in"><div class="sx-h"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input aria-controls="sxL" aria-expanded="true" autocomplete="off" data-tp="sx.ph" id="sxQ" placeholder="ابحث في الصفحات والمشروعات والمنتجات والخدمات" role="combobox" type="search"/><button aria-label="إغلاق" data-ta="ga.close" id="sxX" type="button">Esc</button></div><ul class="sx-l" id="sxL" role="listbox"></ul><p class="sx-f" data-t="sx.hint">Enter للفتح · Esc للإغلاق</p></div></div>
+<button aria-haspopup="dialog" class="rfq-fab" id="fab" type="button"><svg viewbox="0 0 24 24"><path d="M4 5h16l-2 9H7L5 3H2M8 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM17 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"></path></svg><span data-t="rfq.btn">طلب عرض سعر</span><em id="fabN">0</em></button>
+<div aria-labelledby="drT" aria-modal="true" class="drawer" id="drawer" role="dialog">
+<div class="scrim" data-x=""></div>
+<div class="sheet"><div class="sheet-h"><b data-t="rfq.t" id="drT">طلب عرض السعر</b><button aria-label="Close" class="mc-x" data-x="" type="button">×</button></div>
+<ul class="sheet-l" id="drL"></ul><p class="sheet-e" data-t="rfq.empty" id="drE">لم تُضف شيئًا بعد. أضف منتجات أو كوردًا مخصصًا، ثم أرسل القائمة كلها في رسالة واحدة.</p>
+<div class="sheet-f"><a class="btn wa-btn" data-t="rfq.wa" href="#" id="drWa" rel="noopener" target="_blank">أرسل على واتساب</a><div class="row2"><a class="btn btn-g btn-sm" data-t="rfq.mail" href="#" id="drMail">أرسل بالبريد</a><button class="btn btn-g btn-sm" data-t="rfq.copy" id="drCopy" type="button">انسخ القائمة</button></div><button class="btn btn-sm" data-t="rfq.clear" id="drClr" style="color:var(--mut)" type="button">مسح</button></div>
+</div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="wa" id="wa">
+<div aria-labelledby="waT" class="wa-card" hidden="" id="waCard" role="dialog">
+<div class="wa-h"><span class="wa-av"><img alt="" decoding="async" loading="lazy" src="img/mark.svg"/></span><div><b data-t="wa.t" id="waT">تواصل مع 3TECH</b><small><i></i><span data-t="wa.s">فريق المبيعات على واتساب</span></small></div><button aria-label="إغلاق المحادثة" class="wa-x" data-ta="wa.x" id="waX" type="button">×</button></div>
+<div class="wa-b"><p class="wa-msg" data-t="wa.hi">أهلاً! كيف يمكننا مساعدتك؟ اختر موضوعاً وسنكمل المحادثة على واتساب.</p><div class="wa-q" id="waQ"></div></div>
+</div>
+<button aria-controls="waCard" aria-expanded="false" aria-label="تواصل عبر واتساب" class="wa-fab" data-ta="wa.open" id="waBtn" type="button"><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"></path></svg><i class="wa-dot"></i></button>
+</div>
+<button aria-label="العودة للأعلى" class="totop" data-ta="tt.up" id="totop" type="button"><svg aria-hidden="true" viewbox="0 0 44 44"><circle class="tt-bg" cx="22" cy="22" r="19"></circle><circle class="tt-v" cx="22" cy="22" id="ttV" r="19"></circle><path d="M15 25l7-7 7 7"></path></svg></button>
+<div aria-label="Photo" aria-modal="true" class="lb" hidden="" id="lb" role="dialog">
+<button aria-label="إغلاق" class="lb-x" data-ta="ga.close" id="lbX" type="button">×</button>
+<button aria-label="الصورة السابقة" class="lb-n lb-p" data-ta="ga.prev" id="lbP" type="button"><svg viewbox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<figure><img alt="" decoding="async" id="lbI" loading="lazy"/><figcaption id="lbC"></figcaption></figure>
+<button aria-label="الصورة التالية" class="lb-n lb-nx" data-ta="ga.next" id="lbN" type="button"><svg viewbox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg></button>
+</div>
+<div aria-hidden="true" class="cur" id="cur"></div>
+<script defer="" src="js/data.js?v=bdded761"></script>
+<script defer="" src="js/geo-gov.js?v=70aea8b9"></script>
+<script defer="" src="js/i18n-pages.js?v=273d1ece"></script>
+<script defer="" src="js/i18n-brief.js?v=5bba7f0b"></script>
+<script defer="" src="js/i18n-gear.js?v=8d497710"></script>
+<script defer="" src="js/i18n-plus.js?v=6c05dc4b"></script>
+<script defer="" src="js/ill.js?v=e9b48fdf"></script>
+<script defer="" src="js/app.js?v=9b262ed4"></script>
+<script defer="" src="lib/gsap.min.js?v=ff86cb55"></script>
+<script defer="" src="lib/ScrollTrigger.min.js?v=2e3b8c36"></script>
+<script defer="" src="lib/lenis.min.js?v=5a44a112"></script>
+<script defer="" src="lib/vanilla-tilt.min.js?v=d9f8336a"></script>
+<script defer="" src="lib/confetti.browser.js?v=2ef0aa35"></script>
+<script defer="" src="js/plus.js?v=46a86e1a"></script>
+<script defer="" src="js/pages.js?v=dbc796e5"></script>
+<script defer="" src="js/real.js?v=97c5df3f"></script>
+<script defer="" src="js/gear.js?v=6942e6d9"></script>
+<script defer="" src="js/vendors.js?v=665c312b"></script>
+<script defer="" src="js/track.js?v=e9ea8840"></script>
+<script defer="" src="js/search.js?v=d5056c2f"></script>
+</body>
+</html>

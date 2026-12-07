@@ -28,3 +28,18 @@
 - [NEXCONEC](https://3tech-eg.com/vendor-nexconec.html): MTP/MPO and high-density fiber (Hong Kong)
 - [HFCL](https://3tech-eg.com/vendor-hfcl.html): optical fiber and cables, interconnect, Wi-Fi, 5G (India)
 - [R&M](https://3tech-eg.com/vendor-rm.html): LAN, data center and public network cabling, inteliPhy (Switzerland)
+
+## Solutions
+- [Structured cabling installation in Egypt](https://3tech-eg.com/structured-cabling-egypt.html): Copper and fiber cabling for offices, compounds, hospitals, hotels and government buildings: designed to standard, installed by our own crews and certified link by link.
+- [Fiber optic installation and splicing in Egypt](https://3tech-eg.com/fiber-optic-installation-egypt.html): Indoor and outdoor fiber networks: backbones, campus links, ODFs, fusion splicing and OTDR testing, with cables and assemblies supplied from stock in Cairo.
+- [Data center cabling in Egypt](https://3tech-eg.com/data-center-cabling-egypt.html): High-density fiber and copper for server rooms, enterprise data centers and AI clusters: pre-terminated MPO, racks, containment and documentation.
+- [FTTH and GPON networks for compounds and buildings](https://3tech-eg.com/ftth-network-egypt.html): Fiber to the home for residential compounds, towers and commercial buildings: design, splitters, distribution boxes, drop cables and testing.
+- [Network cabling testing and certification](https://3tech-eg.com/network-testing-certification-egypt.html): Independent proof that every link meets its category or loss budget: copper certification, fiber Tier 1 and Tier 2 testing, and clear reports for handover and warranty.
+
+## Guides
+- [Cat6 vs Cat6A: which cable should you install?](https://3tech-eg.com/guide-cat6-vs-cat6a.html): The short answer: Cat6A for new offices that need 10 Gbit/s or high-power PoE, Cat6 where 1 Gbit/s is enough and space or budget is tight.
+- [OM3, OM4, OM5 and OS2 fiber: what is the difference?](https://3tech-eg.com/guide-fiber-types-om3-om4-os2.html): Multimode fiber (OM) is for short, high-speed links inside buildings and data centers. Single-mode fiber (OS2) is for long distances, outdoor routes and FTTH.
+- [How to calculate a fiber optic loss budget](https://3tech-eg.com/guide-fiber-loss-budget.html): A loss budget is the maximum light loss a link is allowed to have. You calculate it before installation and compare test results against it at handover.
+- [MPO/MTP polarity explained: methods A, B and C](https://3tech-eg.com/guide-mpo-polarity.html): Polarity makes sure each transmitter reaches a receiver at the other end. With multi-fiber MPO links, getting it right at design stage saves days on site.
+- [Structured cabling standards: TIA-568, ISO/IEC 11801 and more](https://3tech-eg.com/guide-cabling-standards.html): A quick map of the standards behind a compliant network, and what each one covers.
+- [FTTH and GPON basics for developers and engineers](https://3tech-eg.com/guide-ftth-gpon.html): How a passive optical network brings fiber to every unit, which components it needs and the numbers that drive the design.
