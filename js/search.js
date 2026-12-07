@@ -9,7 +9,7 @@ const root = document.documentElement;
 /* ---------- localized page titles ---------- */
 const PG = {ops:'operations', pro:'projects', jc:'justice-city', trk:'3track', inv:'inventory', lab:'lab', svc:'services', gal:'gallery', cert:'certifications', tl:'tools', news:'news', con:'contact'};
 const page = ($('main') || {}).dataset ? $('main').dataset.page : 'home';
-onLang(() => { document.title = page && page !== 'home' ? `${t('pg.' + page + '.k')} · 3TECHNOLOGY` : `3TECHNOLOGY · ${t('ov.h1')} ${t('ov.h2')}`.trim(); });
+onLang(() => { if (page === 'vendor') { const v = (window.VENDORS || {})[document.querySelector('main').dataset.vendor]; if (v) document.title = v.name + ' · 3TECHNOLOGY'; return; } document.title = page && page !== 'home' ? `${t('pg.' + page + '.k')} · 3TECHNOLOGY` : `3TECHNOLOGY · ${t('ov.h1')} ${t('ov.h2')}`.trim(); });
 
 /* ---------- count-up figures ---------- */
 const cio = new IntersectionObserver(es => es.forEach(e => {
