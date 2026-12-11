@@ -12,6 +12,9 @@ RewriteCond %{HTTP_HOST} ^3tech-eg\.com$ [NC]
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://3tech-eg.com%{REQUEST_URI} [L,R=301]
 
+# The gallery page was removed on 7 Dec 2026; send old links to Projects
+RewriteRule ^gallery\.html$ https://3tech-eg.com/projects.html [L,R=301]
+
 <IfModule mod_mime.c>
   AddType image/webp .webp
   AddType font/woff2 .woff2
