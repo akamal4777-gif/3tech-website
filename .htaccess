@@ -15,6 +15,27 @@ RewriteRule ^ https://3tech-eg.com%{REQUEST_URI} [L,R=301]
 # The gallery page was removed on 7 Dec 2026; send old links to Projects
 RewriteRule ^gallery\.html$ https://3tech-eg.com/projects.html [L,R=301]
 
+# Old online-shop addresses (/3tech/..., Arabic /ar.../3tech/...) from the previous site: 301 to the closest new page
+# so visitors land somewhere useful and Google moves their ranking to the new pages. The trailing ? drops old query strings.
+RewriteRule ^ar[_a-z0-9]*/(3tech/)?shop/category/[^/]*qubix https://3tech-eg.com/ar-vendor-qubix.html? [NC,L,R=301]
+RewriteRule ^ar[_a-z0-9]*/(3tech/)?shop/category/[^/]*nexconec https://3tech-eg.com/ar-vendor-nexconec.html? [NC,L,R=301]
+RewriteRule ^ar[_a-z0-9]*/(3tech/)?shop/category/[^/]*(hfcl|futureline) https://3tech-eg.com/ar-vendor-hfcl.html? [NC,L,R=301]
+RewriteRule ^ar[_a-z0-9]*/(3tech/)?shop/category/[^/]*(r-m|rdm|reichle) https://3tech-eg.com/ar-vendor-rm.html? [NC,L,R=301]
+RewriteRule ^ar[_a-z0-9]*/(3tech/)?shop https://3tech-eg.com/ar-inventory.html? [NC,L,R=301]
+RewriteRule ^ar[_a-z0-9]*/(3tech/)?contactus https://3tech-eg.com/ar-contact.html? [NC,L,R=301]
+RewriteRule ^ar[_a-z0-9]*/(3tech/)?blog https://3tech-eg.com/ar-news.html? [NC,L,R=301]
+RewriteRule ^ar[_a-z0-9]*/3tech(/.*)?$ https://3tech-eg.com/ar.html? [NC,L,R=301]
+RewriteRule ^(3tech/)?shop/category/[^/]*qubix https://3tech-eg.com/vendor-qubix.html? [NC,L,R=301]
+RewriteRule ^(3tech/)?shop/category/[^/]*nexconec https://3tech-eg.com/vendor-nexconec.html? [NC,L,R=301]
+RewriteRule ^(3tech/)?shop/category/[^/]*(hfcl|futureline) https://3tech-eg.com/vendor-hfcl.html? [NC,L,R=301]
+RewriteRule ^(3tech/)?shop/category/[^/]*(r-m|rdm|reichle) https://3tech-eg.com/vendor-rm.html? [NC,L,R=301]
+RewriteRule ^(3tech/)?shop(/.*)?$ https://3tech-eg.com/inventory.html? [NC,L,R=301]
+RewriteRule ^(3tech/)?contactus https://3tech-eg.com/contact.html? [NC,L,R=301]
+RewriteRule ^(3tech/)?(aboutus|about-us) https://3tech-eg.com/? [NC,L,R=301]
+RewriteRule ^(3tech/)?blog https://3tech-eg.com/news.html? [NC,L,R=301]
+RewriteRule ^(3tech/)?(slides|event|jobs|appointment) https://3tech-eg.com/? [NC,L,R=301]
+RewriteRule ^3tech(/.*)?$ https://3tech-eg.com/? [NC,L,R=301]
+
 <IfModule mod_mime.c>
   AddType image/webp .webp
   AddType font/woff2 .woff2
