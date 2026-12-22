@@ -31,6 +31,11 @@
 - [HFCL](https://3tech-eg.com/vendor-hfcl.html): optical fiber and cables, interconnect, Wi-Fi, 5G (India)
 - [R&M](https://3tech-eg.com/vendor-rm.html): LAN, data center and public network cabling, inteliPhy (Switzerland)
 
+## Fiber patch cords and assemblies (made in Cairo)
+- [Fiber optic patch cords in Egypt](https://3tech-eg.com/fiber-patch-cords-egypt.html): LC, SC, FC, ST, E2000 and MPO patch cords and pigtails, single-mode and multimode, UPC/APC, made to length and tested in Cairo with a report per cord. Arabic: https://3tech-eg.com/ar-fiber-patch-cords-egypt.html
+- [Fiber optic cable assembly in Cairo](https://3tech-eg.com/fiber-optic-assembly-egypt.html): custom MPO/MTP trunks, fan-outs, pigtails and pre-terminated cables. Arabic: https://3tech-eg.com/ar-fiber-optic-assembly-egypt.html
+- [How to choose a fiber patch cord](https://3tech-eg.com/guide-choose-fiber-patch-cord.html): connector, UPC vs APC, fiber type, simplex/duplex, jacket.
+
 ## Solutions
 - [Structured cabling installation in Egypt](https://3tech-eg.com/structured-cabling-egypt.html): Copper and fiber cabling for offices, compounds, hospitals, hotels and government buildings: designed to standard, installed by our own crews and certified link by link.
 - [Fiber optic installation and splicing in Egypt](https://3tech-eg.com/fiber-optic-installation-egypt.html): Indoor and outdoor fiber networks: backbones, campus links, ODFs, fusion splicing and OTDR testing, with cables and assemblies supplied from stock in Cairo.
